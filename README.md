@@ -5,7 +5,7 @@ Perfect as a starter template or learning project.
 
 🔗 Live Demo
 
-👉[ https://your-live-link.com](https://e-commerce-desi-store.vercel.app/)
+👉[ DesiStore](https://e-commerce-desi-store.vercel.app/)
 
 
 ✨ Features
