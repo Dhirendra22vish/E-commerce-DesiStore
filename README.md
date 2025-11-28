@@ -1,50 +1,46 @@
-📦 E-commerce DesiStore
+🌟 E-commerce DesiStore
 
-A modern and simple Next.js e-commerce template. Perfect for small store UI, demo products, and frontend practice. Lightweight, clean, and easy to customize.
+A clean and modern Next.js e-commerce frontend built for showcasing products with a simple and responsive UI.
+Perfect as a starter template or learning project.
 
-🚀 Features
+🔗 Live Demo
+
+👉[ https://your-live-link.com](https://e-commerce-desi-store.vercel.app/)
+
+
+✨ Features
 
 Modern Next.js App Router
+Fully responsive layout
+Featured products section
+Clean and scalable folder structure
+Simple, minimal UI
 
-Responsive storefront layout
+🛠️ Tech Stack
+Next.js
+React
+CSS / Tailwind (optional)
+Node.js
 
-Featured & latest products
+📂 Project Structure
+app/
+ ├─ page.tsx
+ ├─ layout.tsx
+ ├─ components/
+public/
+styles/
 
-Clean folder structure
-
-Easy to customize UI
-
-🛠 Getting Started
-
-Install packages:
-
+🧭 Getting Started
+Install dependencies
 npm install
 
-
-Start dev server:
-
+Start development server
 npm run dev
 
 
-Open your browser at:
-http://localhost:3000
+Then open:
+👉 http://localhost:3000
 
-📂 Project Structure
-app/          → Main pages & components  
-public/       → Images & static files  
-styles/       → Global styles  
-
-📦 Tech Stack
-
-Next.js
-
-React
-
-CSS / Tailwind (if you use)
-
-Node.js
-
-🚀 Deployment
-
-Best deployment: Vercel
-Just connect your GitHub repo and hit deploy.
+📘 Notes
+Customize UI inside app/components/
+Update product details as needed
