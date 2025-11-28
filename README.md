@@ -1,40 +1,50 @@
-<<<<<<< HEAD
-# E-commerce-DesiStore
-=======
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📦 E-commerce DesiStore
 
-## Getting Started
+A modern and simple Next.js e-commerce template. Perfect for small store UI, demo products, and frontend practice. Lightweight, clean, and easy to customize.
 
-First, run the development server:
+🚀 Features
 
-```bash
+Modern Next.js App Router
+
+Responsive storefront layout
+
+Featured & latest products
+
+Clean folder structure
+
+Easy to customize UI
+
+🛠 Getting Started
+
+Install packages:
+
+npm install
+
+
+Start dev server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser at:
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📂 Project Structure
+app/          → Main pages & components  
+public/       → Images & static files  
+styles/       → Global styles  
 
-## Learn More
+📦 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+Next.js
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+React
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+CSS / Tailwind (if you use)
 
-## Deploy on Vercel
+Node.js
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🚀 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
->>>>>>> 131213b (Initial commit with Featured Products fix)
+Best deployment: Vercel
+Just connect your GitHub repo and hit deploy.
